@@ -1,4 +1,5 @@
 # Documentation
+
 ## Installation
 Gutefrage API can be installed like every other python package: `pip install gutefrage`
 
