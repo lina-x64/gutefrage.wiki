@@ -1,4 +1,4 @@
-# Documentation
+# Classes and functions
 
 ### `gutefrage(username, password)`
 Creates a new gutefrage.net client and logs in to an existing account.
