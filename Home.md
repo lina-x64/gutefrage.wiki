@@ -81,4 +81,11 @@ message | `string` | message to reply
 Returns information aubout the question in JSON format as `string`.
 
 ### `_question().like`
-Likes a question. 
+Likes a question.
+
+### `new(amount)` => `string`
+Returns the newest questions on gutefrage.net as JSON formatted `string`
+
+Param | Type | Description
+--- | --- | ---
+amount | `int` | the amount of requested question
