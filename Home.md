@@ -1,7 +1,8 @@
-# Installation
+# Documentation
+## Installation
 Gutefrage API can be installed like every other python package: `pip install gutefrage`
 
-# Getting started
+## Getting started
 In this example we are going to mark a question from gutefrage.net as liked.
 First we have to create a new client with username and password:
 ```python 
@@ -37,7 +38,7 @@ And we can finally give it a like!
 question.like
 ```
 
-# Classes and functions
+## Classes and functions
 
 ### `gutefrage(username, password)`
 Creates a new gutefrage.net client and logs in to an existing account.
