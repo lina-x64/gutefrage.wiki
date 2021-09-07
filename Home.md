@@ -56,8 +56,8 @@ Param | Type | Description
 --- | --- | ---
 title | `string` | last part of questions url
 
-### `gutefrage.convert_to_url(id)` => `string`
-Converts the questions ID in the questions URL. Returns the Url as `string`
+### `gutefrage.convert_to_stripped(id)` => `string`
+Converts the questions ID into a stripped_title. Returns the stripped title as `string`
 
 Param | Type | Description
 --- | --- | ---
