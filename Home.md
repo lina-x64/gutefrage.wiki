@@ -83,7 +83,7 @@ Returns information aubout the question in JSON format as `string`.
 ### `_question().like`
 Likes a question.
 
-### `new(amount)` => `string`
+### `new(amount)` => `list`
 Returns the newest questions on gutefrage.net as JSON formatted `list`
 
 Param | Type | Description
