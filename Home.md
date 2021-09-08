@@ -77,14 +77,14 @@ Param | Type | Description
 --- | --- | ---
 message | `string` | message to reply
 
-### `_question().info()` => `string`
-Returns information aubout the question in JSON format as `string`.
+### `_question().info()` => `dict`
+Returns information aubout the question as `dictionary`.
 
 ### `_question().like`
 Likes a question.
 
-### `new(amount)` => `list`
-Returns the newest questions on gutefrage.net as JSON formatted `list`
+### `new(amount)` => `dict`
+Returns the newest questions on gutefrage.net as `dictionary`
 
 Param | Type | Description
 --- | --- | ---
