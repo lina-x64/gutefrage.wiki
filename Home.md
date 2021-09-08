@@ -83,8 +83,8 @@ Returns information aubout the question as `dictionary`.
 ### `_question().like`
 Likes a question.
 
-### `new(amount)` => `dict`
-Returns the newest questions on gutefrage.net as `dictionary`
+### `new(amount)` => `list`
+Returns the newest questions on gutefrage.net as `list `
 
 Param | Type | Description
 --- | --- | ---
