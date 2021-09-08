@@ -49,7 +49,7 @@ Param | Type | Description
 username | `string` | username for a gutefrage.net account
 password | `string` | password for a gutefrage.net account
 
-### `gutefrage.convert_to_id(title)` => `int`
+### `gutefrage.convert_to_id(stripped_title)` => `int`
 Gets the questions ID by stripped title. Returns the ID as `integer`
 
 Param | Type | Description
