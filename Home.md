@@ -11,7 +11,7 @@ import gutefrage as gf
 
 gfclient = gf.gutefrage("username", "password")
 ```
-To interact with an specific question we need its **id**. To get the id we need its **stripped_title**. The stripped_title can be found in the last part of its url called like this:
+To interact with an specific question we need its **id**. To get the id we need its **stripped_title**. The stripped_title can be found in the last part of its url:
 
 The Url: `https://www.gutefrage.net/frage/wie-berechnet-man-die-quadratwurzel-aus-625`
 
