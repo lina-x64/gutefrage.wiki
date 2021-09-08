@@ -50,11 +50,11 @@ username | `string` | username for a gutefrage.net account
 password | `string` | password for a gutefrage.net account
 
 ### `gutefrage.convert_to_id(title)` => `int`
-Gets the questions ID by title. Returns the ID as `integer`
+Gets the questions ID by stripped title. Returns the ID as `integer`
 
 Param | Type | Description
 --- | --- | ---
-title | `string` | last part of questions url
+stripped_title | `string` | last part of questions url
 
 ### `gutefrage.convert_to_stripped(id)` => `string`
 Converts the questions ID into a stripped_title. Returns the stripped title as `string`
